@@ -1,0 +1,23 @@
+/* mapa v4 (celular, telão e testes) */
+.mapa4.mapa-vp{position:relative;overflow:hidden;touch-action:none;background:#f3f1ec;user-select:none;-webkit-user-select:none}
+.mapa4 .mapa-cv{position:absolute;left:0;top:0;transform-origin:0 0;width:11080px;height:5700px;will-change:transform}
+.mapa4 .mapa-cv>svg{position:absolute;left:0;top:0;width:11080px;height:5700px}
+.mapa4 .mapa-rota,.mapa4 .mapa-rastro,.mapa4 .mapa-pinos{pointer-events:none}
+.mapa4 .carro-pos{transition:transform .36s cubic-bezier(.3,.7,.3,1)}
+.mapa4 .carro4.meu{filter:drop-shadow(0 0 14px #1a73e8aa)}
+.mapa4.longe .carro4:not(.meu){opacity:.92}
+.mapa4 .mapa-zoom{position:absolute;right:12px;bottom:calc(var(--folha,0px) + 84px);display:flex;flex-direction:column;gap:0;z-index:3;background:#fff;border-radius:10px;box-shadow:0 1px 4px #0003,0 2px 10px #0001;overflow:hidden}
+.mapa4 .mapa-zoom button{width:44px;height:44px;border:0;background:#fff;color:#5f6368;font:400 26px/1 Roboto,Arial,sans-serif;display:grid;place-items:center;cursor:pointer}
+.mapa4 .mapa-zoom button+button{border-top:1px solid #e8eaed}
+.mapa4 .mapa-eu{position:absolute;right:12px;bottom:calc(var(--folha,0px) + 18px);width:52px;height:52px;border-radius:50%;border:0;background:#fff;color:#5f6368;box-shadow:0 1px 4px #0003,0 3px 12px #0002;display:grid;place-items:center;z-index:3;cursor:pointer}
+.mapa4.seguindo .mapa-eu{color:#1a73e8}
+.mapa4 .mapa-bolhas{position:absolute;inset:0;pointer-events:none;z-index:2}
+.mapa4 .bolha-mapa{position:absolute;left:0;top:0;background:var(--cor,#202124);color:#fff;font:500 13px/1.3 Roboto,Inter,sans-serif;padding:7px 12px;border-radius:12px;max-width:230px;box-shadow:0 4px 14px #0004;opacity:0;scale:.6;transition:opacity .25s,scale .3s cubic-bezier(.2,1.4,.4,1)}
+.mapa4 .bolha-mapa::after{content:'';position:absolute;left:50%;bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:var(--cor,#202124)}
+.mapa4 .bolha-mapa.on{opacity:1;scale:1}
+.mapa4 .bolha-mapa.info{background:#fff;color:#202124;box-shadow:0 2px 10px #0003}
+.mapa4 .bolha-mapa.info::after{border-top-color:#fff}
+.mapa4 .bolha-mapa.grande{font:700 16px/1.2 Roboto,Inter,sans-serif;text-align:center;padding:9px 16px}
+.mapa4 .bolha-mapa.grande span{display:block;font:400 12px Roboto,Inter,sans-serif;opacity:.9}
+.mapa4 .bolha-mapa.festa{animation:festa4 .9s ease-in-out 3}
+@keyframes festa4{50%{translate:0 -6px}}

@@ -1,0 +1,4 @@
+.env*
+scripts
+node_modules
+v5-mapa-teste.html

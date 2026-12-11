@@ -1,0 +1,158 @@
+{
+ "base": "http://localhost:4321",
+ "n": 4,
+ "res": [
+  [
+   "Criação de sala",
+   true,
+   "código GV3VB PIN 2048"
+  ],
+  [
+   "Entrar pelo código (todos)",
+   true,
+   "4 celulares"
+  ],
+  [
+   "Animação de formatação ~30 s",
+   true,
+   "terminou 31s após início"
+  ],
+  [
+   "Criação de personagem com foto + carteirinha",
+   true,
+   "foto na carteirinha de todos"
+  ],
+  [
+   "Início: celulares ligam (boot) com aparelhos diferentes",
+   true,
+   "['galaxiaa15', 'positivinho', 'galaxiaa15', 'ifone11'] ['aparelho so-oneui', 'aparelho so-stock', 'aparelho so-oneui', 'aparelho so-ios']"
+  ],
+  [
+   "Apresentação: roteiro + cronômetro no celular, mestre ajusta atributos e aluno é notificado",
+   true,
+   "rep 26 → 32"
+  ],
+  [
+   "Convite em massa por e-mail / spam / zapzap",
+   true,
+   "['entrada', 'entrada', 'entrada', 'spam']"
+  ],
+  [
+   "Mestre vê as respostas dos alunos",
+   true,
+   "4 respostas"
+  ],
+  [
+   "Carta (golpe C35) só para um jogador + resposta",
+   true,
+   "golpes caídos: {'caiu': 1, 'evitou': 1}"
+  ],
+  [
+   "Pix entre jogadores",
+   true,
+   "468→418 e 774→824"
+  ],
+  [
+   "CTPS + salário (líquido INSS) + imposto (Leão)",
+   true,
+   "313 → salário 2061 → imposto 1909"
+  ],
+  [
+   "Prisão + fiança no banco",
+   true,
+   "preso → pagou R$ 500 → solto"
+  ],
+  [
+   "Mudança de atributo (painel do mestre → celular)",
+   true,
+   "fel 49 → 54"
+  ],
+  [
+   "Ligação: toque, atender, áudio gravado tocando, cronômetro",
+   true,
+   "currentTime=3.4s duração=21.4s"
+  ],
+  [
+   "Ligação com escolha depois + ligação recusada",
+   true,
+   "ok"
+  ],
+  [
+   "Ligação em massa (todos)",
+   true,
+   "4 celulares tocando"
+  ],
+  [
+   "Áudio de zap (disparado pelo mestre) toca com velocidade",
+   true,
+   "3 áudios no chat, currentTime=3.7s, velocidade 1.5x"
+  ],
+  [
+   "Áudio pré-gerado do histórico toca",
+   true,
+   "A01.mp3"
+  ],
+  [
+   "Redes sociais",
+   false,
+   "EXCEÇÃO: Page.fill: Timeout 30000ms exceeded."
+  ],
+  [
+   "Minigame Quiz Financeiro dá moedas",
+   true,
+   "{'jogo': 'Quiz', 'moedas': 50, 'ganho': 50}"
+  ],
+  [
+   "Minigame snake abre e roda",
+   true,
+   ""
+  ],
+  [
+   "Minigame 2048 abre e roda",
+   true,
+   ""
+  ],
+  [
+   "Minigame flappy abre e roda",
+   true,
+   ""
+  ],
+  [
+   "Minigame caca abre e roda",
+   true,
+   ""
+  ],
+  [
+   "Mestre bloqueia jogos",
+   true,
+   ""
+  ],
+  [
+   "Dinâmica: instrução + cronômetro, jogos bloqueados, nota muda atributos e dinheiro",
+   true,
+   "dinheiro 618 → 1118"
+  ],
+  [
+   "3 rodadas de dado: fichas andam no mapa",
+   true,
+   "['10', '11', '9', '9']"
+  ],
+  [
+   "Tela trinca / linhas verdes durante a partida",
+   true,
+   ""
+  ],
+  [
+   "Salvar e retomar a sala em outro navegador (código + PIN)",
+   true,
+   "rodada 3, 4 jogadores"
+  ],
+  [
+   "Relatório final em slides",
+   true,
+   "11 slides"
+  ]
+ ],
+ "erros": [],
+ "seg": 340.8488256931305
+}

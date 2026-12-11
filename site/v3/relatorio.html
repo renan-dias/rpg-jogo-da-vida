@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vice Varginha · Resultados da turma</title>
+<link rel="icon" href="/v2/icones/icone-192.png">
+<link rel="stylesheet" href="/css/v2/mestre2.css">
+<link rel="stylesheet" href="/css/v3/mestre3.css">
+<style>
+html,body{height:100%;overflow:hidden;background:var(--tinta)}
+.slide{position:absolute;inset:0;display:none;padding:5vh 6vw;background:var(--papel);overflow:hidden}
+.slide.on{display:flex;flex-direction:column}
+.slide h1{font-size:7.5vh;font-weight:800;text-transform:uppercase;line-height:.95;margin-bottom:2vh;border-left:1.6vh solid var(--verm);padding-left:2vh}
+.slide h2{font-size:4.2vh;font-weight:800;margin:1vh 0}
+.slide p,.slide li{font-size:2.6vh}
+.slide .barra{font-size:2.2vh;grid-template-columns:minmax(160px,40%) 1fr 12vh}
+.slide .barra .t{height:2.6vh}
+.slide .num-grande b{font-size:6vh}.slide .num-grande span{font-size:1.9vh}
+.capa{justify-content:center;background:var(--tinta)!important;color:#fff}
+.capa .marca{font-size:14vh;border-color:var(--verm)}
+.rodape{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;padding:8px 16px;color:#fff8;font-size:13px;z-index:5;pointer-events:none}
+.nav{position:fixed;right:12px;top:10px;z-index:6;display:flex;gap:6px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6vh;flex:1;min-height:0}
+.card{background:#fff;border:2px solid var(--tinta);border-radius:12px;padding:1.4vh 1.6vh;font-size:1.8vh;overflow:hidden}
+.card b.n{font-family:'Barlow Condensed';font-size:3vh;display:block}
+.card ul{margin:.6vh 0 0;padding-left:2vh}.card li{font-size:1.75vh;margin:.3vh 0}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:4vw;flex:1;min-height:0}
+.pergunta{font-size:4.6vh;font-family:'Barlow Condensed';font-weight:700;line-height:1.15;margin:2.4vh 0;padding-left:2vh;border-left:.8vh solid var(--ouro)}
+@media print{html,body{overflow:visible;height:auto;background:#fff}.slide{position:relative;display:flex!important;page-break-after:always;height:100vh;width:100vw}.nav,.rodape{display:none}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="nav"><button class="b peq" id="ant">←</button><button class="b peq" id="prox">→</button><button class="b peq" id="tela">Tela cheia</button><button class="b peq" onclick="print()">PDF</button></div>
+<div class="rodape"><span id="pag"></span><span>setas ← → para navegar · F para tela cheia</span></div>
+<div id="toasts"></div>
+<script type="module" src="/js/v3/relatorio3.js"></script>
+</body>
+</html>

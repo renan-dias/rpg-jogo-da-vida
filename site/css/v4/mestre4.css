@@ -1,0 +1,33 @@
+/* Painel v4: Vice Maps no centro, fila de turnos e D20 no telão */
+.mapa-box.mapa4{background:#f3f1ec}
+.mapa4 .mapa-eu{display:none}
+.mapa4 .mapa-zoom{bottom:16px}
+.fila4{position:absolute;left:50%;top:12px;translate:-50% 0;z-index:6;background:#fff;border-radius:16px;box-shadow:0 1px 4px #0003,0 4px 16px #0002;padding:8px 14px 10px;display:none;max-width:calc(100% - 300px);font-family:Roboto,Inter,system-ui,sans-serif;color:#202124}
+.fila4.on{display:block}
+.f4-tit{font-size:14px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.f4-tit .vz{color:#1a73e8}.f4-tit .emp{color:#d93025}
+.f4-av{display:flex;gap:8px;justify-content:center;margin-top:6px;align-items:flex-end}
+.f4-p{display:flex;flex-direction:column;align-items:center;gap:2px;position:relative;opacity:.8}
+.f4-p .av{border:3px solid #fff;box-shadow:0 1px 3px #0003;border-radius:50%;background-size:cover;background-position:center;display:grid;place-items:center;color:#fff;font-weight:700}
+.f4-p.vez{opacity:1}.f4-p.vez .av{border-color:#1a73e8;box-shadow:0 0 0 4px #1a73e855}
+.f4-p.ok{opacity:1}
+.f4-p i{position:absolute;right:-6px;top:-4px;background:#1a73e8;color:#fff;font:700 11px/1 Roboto,sans-serif;font-style:normal;border-radius:9px;padding:3px 5px}
+.f4-p:not(.ok):not(.vez) i{background:#9aa0a6}
+.f4-p small{font-size:11px;color:#5f6368;max-width:64px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.f4-mais{font:600 13px Roboto;color:#5f6368;align-self:center}
+.d20-telao{position:absolute;inset:0;z-index:8;display:grid;place-items:center;align-content:center;gap:14px;background:radial-gradient(circle,#0b1e4588,#0b1e4500 70%);pointer-events:none;animation:d20in .25s ease-out}
+.d20-telao.sai{opacity:0;transition:opacity .4s}
+.d20-3d{perspective:700px;width:220px;height:220px}
+.d20m{width:220px;height:220px;filter:drop-shadow(0 18px 24px #0006)}
+.d20m.gira{animation:d20gira .18s linear infinite}
+.d20m.parou{animation:d20para .5s cubic-bezier(.2,1.6,.4,1)}
+@keyframes d20gira{0%{transform:rotateX(0) rotateY(0) rotateZ(0)}50%{transform:rotateX(60deg) rotateY(120deg) rotateZ(40deg)}100%{transform:rotateX(0) rotateY(360deg) rotateZ(0)}}
+@keyframes d20para{from{transform:scale(.6) rotateY(90deg)}to{transform:none}}
+@keyframes d20in{from{opacity:0}}
+.d20-nome{font:900 34px/1 Roboto,Inter,sans-serif;color:#fff;text-shadow:0 2px 10px #000a;background:#1a73e8;padding:8px 20px;border-radius:30px}
+tr.vez4 td{background:#e8f0fe;font-weight:600}
+body.projetor .fila4{top:16px;padding:12px 20px 14px}
+body.projetor .f4-tit{font-size:22px}
+body.projetor .f4-p small{font-size:14px;max-width:90px}
+body.projetor .d20-3d,body.projetor .d20m{width:320px;height:320px}
+body.projetor .d20-nome{font-size:48px}

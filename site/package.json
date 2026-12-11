@@ -1,0 +1,9 @@
+{
+  "name": "rpg-jogo-da-vida",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0",
+    "ws": "^8.23.0"
+  }
+}

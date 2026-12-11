@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vice Varginha · Relatório final</title>
+<link rel="stylesheet" href="/css/base.css">
+<style>
+html,body{background:#05010f;color:#fff;font-family:Inter,sans-serif}
+.slide{width:1280px;height:720px;margin:20px auto;position:relative;overflow:hidden;border-radius:18px;background:radial-gradient(circle at 80% 0%,#7c3aed55,transparent 50%),radial-gradient(circle at 0% 100%,#ff2e8844,transparent 50%),linear-gradient(160deg,#120a2a,#05010f);padding:56px 70px;box-sizing:border-box;page-break-after:always;break-after:page}
+.slide h1{font-family:Anton;font-weight:400;font-size:60px;margin:0;letter-spacing:1px}
+.slide h2{font-family:Anton;font-weight:400;font-size:44px;margin:0 0 20px;color:#22d3ee}
+.neon{font-family:Pacifico;color:#ff2e88;text-shadow:0 0 16px #ff2e88aa}
+.rod{position:absolute;bottom:22px;left:70px;right:70px;display:flex;justify-content:space-between;font-size:13px;opacity:.6}
+.podio{display:flex;align-items:flex-end;justify-content:center;gap:30px;margin-top:20px}
+.podio .p{text-align:center;width:240px}
+.podio .base{border-radius:16px 16px 0 0;display:grid;place-items:center;font-family:Anton;font-size:64px;margin-top:10px}
+.foto{border-radius:50%;background-size:cover;background-position:center;border:5px solid #fff;margin:0 auto;display:grid;place-items:center;font-weight:900;font-size:36px}
+table{width:100%;border-collapse:collapse;font-size:16px}td,th{padding:7px 10px;border-bottom:1px solid #ffffff1a;text-align:left}th{color:#22d3ee;font-weight:700}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.num{background:#ffffff10;border:1px solid #ffffff22;border-radius:18px;padding:18px}
+.num b{display:block;font-family:Anton;font-weight:400;font-size:54px;color:#facc15;line-height:1.1}
+.barra{display:grid;grid-template-columns:200px 1fr 120px;gap:12px;align-items:center;margin:6px 0;font-size:15px}
+.barra i{display:block;height:20px;border-radius:6px}
+.coment{background:#ffffff10;border-left:5px solid #ff2e88;border-radius:10px;padding:10px 14px;margin:6px 0;font-size:17px}
+.nav{position:fixed;bottom:16px;right:16px;display:flex;gap:8px;z-index:9}
+.nav button{border:0;border-radius:10px;padding:10px 14px;background:#ff2e88;color:#fff;font-weight:700}
+body.apresentar .slide{display:none;margin:0;position:fixed;inset:0;margin:auto;transform-origin:center}
+body.apresentar .slide.on{display:block}
+@media print{body{background:#fff}.nav{display:none}.slide{margin:0;border-radius:0}@page{size:1280px 720px;margin:0}}
+</style>
+</head>
+<body>
+<div id="slides"><div class="slide"><h1>Carregando relatório...</h1></div></div>
+<div class="nav"><button id="ap">▶ Apresentar</button><button onclick="print()">🖨️ Imprimir / PDF</button></div>
+<script type="module">
+import { brl, esc, fotoUrl, ATRIB } from '/js/app/api.js';
+import { ARQUETIPOS } from '/js/dados/personagens.js';
+import { DINAMICAS } from '/js/dados/dinamicas.js';
+const q = new URLSearchParams(location.search); const s = JSON.parse(localStorage.getItem('vv-mestre') || 'null');
+const c = (q.get('c') || (s && s.c) || '').toUpperCase(); const t = q.get('t') || (s && s.c === c ? s.t : '');
+const el = document.getElementById('slides');
+if (!t) el.innerHTML = '<div class="slide"><h1>Abra o relatório pelo painel do mestre</h1><p>Este relatório usa o acesso do mestre salvo neste navegador.</p></div>';
+else carregar();
+async function carregar() {
+  const r = await fetch(`/api/sync?c=${c}&t=${encodeURIComponent(t)}&v=-1&s=0&e=0&ps=0`); const d = await r.json(); if (!r.ok) { el.innerHTML = `<div class="slide"><h1>${esc(d.erro)}</h1></div>`; return; }
+  const e = d.estado; const js = d.jogadores.filter(j => j.status === 'ok' && !j.removido); const posts = d.posts.filter(p => !p.apagado);
+  const pont = (j) => Math.round(Object.keys(ATRIB).reduce((a, k) => a + j.attr[k], 0) + Math.max(-50, Math.min(150, (j.dinheiro + j.investido - j.divida) / 100)) + (j.chegou ? Math.max(5, 30 - (j.ordemChegada - 1) * 5) : 0) + (j.emprego || j.negocio ? 15 : 0) + j.golpes.evitou * 3 - j.golpes.caiu * 5 + Math.min(20, j.seguidores / 100));
+  js.forEach(j => j.pontos = pont(j)); js.sort((a, b) => b.pontos - a.pontos);
+  const foto = (j, tam) => `<div class="foto" style="width:${tam}px;height:${tam}px;background-color:${j.cor};${j.fotoV ? `background-image:url(${fotoUrl(c, j.id, j.fotoV)})` : ''}">${j.fotoV ? '' : esc(j.nome[0])}</div>`;
+  const dur = Math.round(((e.fim || Date.now()) - e.criado) / 60000); const data = new Date(e.criado).toLocaleDateString('pt-BR');
+  const log = e.log || []; const nPix = log.filter(l => l.txt.includes('Pix')).length; const nPresos = log.filter(l => l.txt.includes('Presídio')).length;
+  const tot = (f) => js.reduce((a, j) => a + f(j), 0); const media = (k) => js.length ? Math.round(tot(j => j.attr[k]) / js.length) : 0;
+  const rod = (n) => `<div class="rod"><span>Vice Varginha · O Jogo da Vida — Prática Profissional Empreendedora</span><span>${esc(e.turma || '')} · ${data} · ${n}</span></div>`;
+  let S = []; let n = 0; const add = (h) => S.push(`<div class="slide">${h}${rod(++n)}</div>`);
+  add(`<div style="height:100%;display:flex;flex-direction:column;justify-content:center"><div class="neon" style="font-size:90px">Vice Varginha</div><h1 style="font-size:84px">O JOGO DA VIDA · RELATÓRIO FINAL</h1><p style="font-size:24px;opacity:.85">${esc(e.turma || 'Turma')} · ${data} · ${js.length} jogadores · ${e.rodada} rodadas · ${dur} minutos de partida</p><p style="font-size:18px;opacity:.6">E. E. Deputado Domingos de Figueiredo · Prática Profissional Empreendedora</p></div>`);
+  const top = js.slice(0, 3); const ordem = [top[1], top[0], top[2]].filter(Boolean); const alt = { 0: 300, 1: 220, 2: 160 };
+  add(`<h2>🏆 PÓDIO — ÍNDICE DE VIDA</h2><div class="podio">${ordem.map(j => { const i = js.indexOf(j); return `<div class="p">${foto(j, i === 0 ? 150 : 120)}<div style="font-size:22px;font-weight:800;margin-top:8px">${esc(j.nome)}</div><div style="opacity:.7">${j.pontos} pontos</div><div class="base" style="height:${alt[i]}px;background:${['#facc15', '#cbd5e1', '#d97706'][i]};color:#000">${i + 1}º</div></div>`; }).join('')}</div>`);
+  for (let k = 0; k < js.length; k += 12) add(`<h2>📊 RANKING${js.length > 12 ? ` (${k / 12 + 1})` : ''}</h2><table><tr><th>#</th><th>Jogador</th><th>Pontos</th><th>Dinheiro</th><th>Emprego</th><th>Golpes evitados / caídos</th><th>Chegada</th></tr>${js.slice(k, k + 12).map((j, i) => `<tr><td>${k + i + 1}</td><td><b>${esc(j.nome)}</b></td><td>${j.pontos}</td><td>${brl(j.dinheiro)}</td><td>${j.emprego ? esc(j.emprego.cargo) : j.negocio ? 'Empreendedor(a)' : '—'}</td><td>${j.golpes.evitou} / ${j.golpes.caiu}</td><td>${j.chegou ? j.ordemChegada + 'º' : '—'}</td></tr>`).join('')}</table>`);
+  add(`<h2>📈 NÚMEROS DA PARTIDA</h2><div class="nums">${[[js.length, 'jogadores'], [e.rodada, 'rodadas'], [dur + ' min', 'de partida'], [tot(j => j.golpes.caiu), 'golpes caídos 🚨'], [tot(j => j.golpes.evitou), 'golpes evitados 🛡️'], [js.filter(j => j.emprego).length, 'com carteira assinada'], [js.filter(j => j.negocio).length, 'empreendedores'], [nPix, 'Pix entre jogadores'], [nPresos, 'idas ao presídio'], [posts.length, 'posts nas redes'], [tot(j => j.notas.length), 'avaliações em dinâmicas'], [brl(tot(j => j.dinheiro)), 'dinheiro na turma']].map(([v, l]) => `<div class="num"><b>${v}</b>${l}</div>`).join('')}</div>`);
+  const max = Math.max(1, ...js.map(j => Math.abs(j.dinheiro)));
+  for (let k = 0; k < js.length; k += 14) add(`<h2>💰 DINHEIRO NO FIM DA PARTIDA</h2>${[...js].sort((a, b) => b.dinheiro - a.dinheiro).slice(k, k + 14).map(j => `<div class="barra"><span>${esc(j.nome)}</span><i style="width:${Math.max(1, Math.abs(j.dinheiro) / max * 100)}%;background:${j.dinheiro >= 0 ? 'linear-gradient(90deg,#16a34a,#4ade80)' : '#ef4444'}"></i><b>${brl(j.dinheiro)}</b></div>`).join('')}`);
+  add(`<h2>🧭 MÉDIA DE ATRIBUTOS DA TURMA</h2>${Object.entries(ATRIB).map(([k, [nm, cor]]) => `<div class="barra" style="font-size:22px;margin:18px 0"><span>${nm}</span><i style="width:${media(k)}%;background:${cor}"></i><b>${media(k)}/100</b></div>`).join('')}<p style="opacity:.7">Seguidores (média): ${js.length ? Math.round(tot(j => j.seguidores) / js.length) : 0} · Dívida total: ${brl(tot(j => j.divida))} · Guardado na Caixinha: ${brl(tot(j => j.investido))}</p>`);
+  for (const j of js) {
+    const arq = ARQUETIPOS.find(a => a.id === j.arquetipo) || {}; const cm = [];
+    if (j.emprego) cm.push(`Terminou empregado(a) como ${j.emprego.cargo} na ${j.emprego.empresa} (${brl(j.emprego.salario)}).`); else if (j.negocio) cm.push(`Seguiu o caminho do empreendedorismo com “${j.negocio.nome}” (nível ${j.negocio.nivel}).`); else cm.push('Terminou sem vínculo de trabalho: o que faltou para conseguir a vaga?');
+    if (j.ctps.length > 1) cm.push(`Teve ${j.ctps.length} registros na CTPS Digital.`);
+    if (j.golpes.caiu) cm.push(`Caiu em ${j.golpes.caiu} golpe(s). Lembre: urgência, prêmio inesperado e pedido de código são sinais de alerta.`); if (j.golpes.evitou >= 2) cm.push(`Ótimo radar antigolpe: evitou ${j.golpes.evitou} armadilhas.`);
+    if (j.divida > 0) cm.push(`Saiu com dívida de ${brl(j.divida)} (juros de 6% por mês no jogo!).`); if (j.investido > 0) cm.push(`Guardou ${brl(j.investido)} na Caixinha — reserva de emergência em construção.`);
+    const ns = j.notas.map(x => x.nota); if (ns.length) { const m = ns.reduce((a, b) => a + b, 0) / ns.length; cm.push(`Dinâmicas: ${ns.length} avaliação(ões), média ${m.toFixed(1)}${m >= 4 ? ' — destaque! 🌟' : ''}.`); }
+    const ks = Object.keys(ATRIB).sort((a, b) => j.attr[b] - j.attr[a]); cm.push(`Ponto forte: ${ATRIB[ks[0]][0]} (${j.attr[ks[0]]}). Para desenvolver: ${ATRIB[ks[4]][0]} (${j.attr[ks[4]]}).`);
+    if (j.chegou) cm.push(`Chegou à Ilha da Liberdade em ${j.ordemChegada}º lugar.`);
+    add(`<div style="display:grid;grid-template-columns:260px 1fr;gap:40px"><div style="text-align:center">${foto(j, 220)}<div style="font-size:30px;font-weight:800;margin-top:14px">${esc(j.nome)}</div><div style="opacity:.7">${esc(arq.titulo || '')}</div><div style="font-family:Anton;font-size:60px;color:#facc15">${j.pontos} pts</div><div>#${js.indexOf(j) + 1} no ranking</div></div>
+      <div><h2 style="margin-bottom:10px">${esc(j.nome.toUpperCase())}</h2>${Object.entries(ATRIB).map(([k, [nm, cor]]) => `<div class="barra" style="grid-template-columns:120px 1fr 50px;margin:3px 0"><span>${nm}</span><i style="width:${j.attr[k]}%;background:${cor}"></i><b>${j.attr[k]}</b></div>`).join('')}
+      <p style="margin:8px 0;opacity:.85">💰 ${brl(j.dinheiro)} · 💳 dívida ${brl(j.divida)} · 👥 ${j.seguidores} seguidores · 📱 ${j.defeitos.length ? 'tela ' + j.defeitos.join('/') : 'celular inteiro'}</p>
+      ${cm.slice(0, 6).map(x => `<div class="coment" style="font-size:15px;padding:6px 12px">${esc(x)}</div>`).join('')}${j.comentario ? `<div class="coment" style="border-color:#22d3ee"><b>Comentário do professor:</b> ${esc(j.comentario)}</div>` : ''}</div></div>`);
+  }
+  add(`<h2>💭 PARA REFLETIR</h2>${['Qual escolha do seu personagem mais mudou o rumo da vida dele? Você faria igual na vida real?', 'Que sinais mostravam que uma mensagem ou ligação era golpe?', 'CLT, PJ ou empreender: quais as vantagens e os riscos que você percebeu?', 'Como a sua apresentação e as dinâmicas influenciaram a sua Reputação?', 'O que você vai fazer, de verdade, nos próximos 6 meses para se preparar para o mercado de trabalho?'].map((x, i) => `<div class="coment" style="font-size:22px;margin:14px 0"><b>${i + 1}.</b> ${x}</div>`).join('')}`);
+  el.innerHTML = S.join('');
+}
+let atual = 0; const mostrar = () => { const ss = [...document.querySelectorAll('.slide')]; atual = Math.max(0, Math.min(ss.length - 1, atual)); ss.forEach((s, i) => s.classList.toggle('on', i === atual)); const k = Math.min(innerWidth / 1280, innerHeight / 720); ss.forEach(s => s.style.transform = `scale(${k})`); };
+document.getElementById('ap').onclick = () => { document.body.classList.toggle('apresentar'); if (document.body.classList.contains('apresentar')) { document.documentElement.requestFullscreen?.(); mostrar(); } else document.querySelectorAll('.slide').forEach(s => s.style.transform = ''); };
+addEventListener('keydown', (ev) => { if (!document.body.classList.contains('apresentar')) return; if (['ArrowRight', ' ', 'PageDown'].includes(ev.key)) atual++; if (['ArrowLeft', 'PageUp'].includes(ev.key)) atual--; if (ev.key === 'Escape') document.body.classList.remove('apresentar'); mostrar(); });
+addEventListener('click', (ev) => { if (document.body.classList.contains('apresentar') && !ev.target.closest('.nav')) { atual++; mostrar(); } });
+addEventListener('resize', () => document.body.classList.contains('apresentar') && mostrar());
+</script>
+</body>
+</html>

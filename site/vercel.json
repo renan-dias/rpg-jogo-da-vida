@@ -1,0 +1,186 @@
+{
+ "functions": {
+  "api/*.js": {
+   "maxDuration": 15
+  }
+ },
+ "headers": [
+  {
+   "source": "/audio/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=604800"
+    }
+   ]
+  },
+  {
+   "source": "/(.*)\\.(js|css|svg)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=60, must-revalidate"
+    }
+   ]
+  },
+  {
+   "source": "/v2/sw.js",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache"
+    },
+    {
+     "key": "Service-Worker-Allowed",
+     "value": "/v2/"
+    }
+   ]
+  },
+  {
+   "source": "/v3/sw.js",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache"
+    },
+    {
+     "key": "Service-Worker-Allowed",
+     "value": "/v3/"
+    }
+   ]
+  },
+  {
+   "source": "/v2/manifest.webmanifest",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "application/manifest+json"
+    }
+   ]
+  },
+  {
+   "source": "/v3/manifest.webmanifest",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "application/manifest+json"
+    }
+   ]
+  },
+  {
+   "source": "/v4/sw.js",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache"
+    },
+    {
+     "key": "Service-Worker-Allowed",
+     "value": "/v4/"
+    }
+   ]
+  },
+  {
+   "source": "/v4/manifest.webmanifest",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "application/manifest+json"
+    }
+   ]
+  },
+  {
+   "source": "/v5/sw.js",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache"
+    },
+    {
+     "key": "Service-Worker-Allowed",
+     "value": "/v5/"
+    }
+   ]
+  },
+  {
+   "source": "/v5/manifest.webmanifest",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "application/manifest+json"
+    }
+   ]
+  }
+ ],
+ "rewrites": [
+  {
+   "source": "/v5/relatorio",
+   "destination": "/v5/relatorio.html"
+  },
+  {
+   "source": "/v5/mestre",
+   "destination": "/v5/mestre.html"
+  },
+  {
+   "source": "/v5/c",
+   "destination": "/v5/c.html"
+  },
+  {
+   "source": "/v4/relatorio",
+   "destination": "/v4/relatorio.html"
+  },
+  {
+   "source": "/v4/mestre",
+   "destination": "/v4/mestre.html"
+  },
+  {
+   "source": "/v4/c",
+   "destination": "/v4/c.html"
+  },
+  {
+   "source": "/v3/c",
+   "destination": "/v3/c.html"
+  },
+  {
+   "source": "/v3/mestre",
+   "destination": "/v3/mestre.html"
+  },
+  {
+   "source": "/v3/relatorio",
+   "destination": "/v3/relatorio.html"
+  },
+  {
+   "source": "/v2/c",
+   "destination": "/v2/c.html"
+  },
+  {
+   "source": "/v2/mestre",
+   "destination": "/v2/mestre.html"
+  },
+  {
+   "source": "/v2/relatorio",
+   "destination": "/v2/relatorio.html"
+  },
+  {
+   "source": "/v1/c",
+   "destination": "/celular.html"
+  },
+  {
+   "source": "/v1/mestre",
+   "destination": "/mestre.html"
+  }
+ ],
+ "cleanUrls": false,
+ "redirects": [
+  {
+   "source": "/c",
+   "destination": "/v5/c",
+   "permanent": false
+  },
+  {
+   "source": "/mestre",
+   "destination": "/v5/mestre",
+   "permanent": false
+  }
+ ]
+}

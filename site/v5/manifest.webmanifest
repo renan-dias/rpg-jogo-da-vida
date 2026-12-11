@@ -1,0 +1,20 @@
+{
+  "name": "Vice Varginha · O Jogo da Vida",
+  "short_name": "Vice Maps",
+  "description": "Jogo pedagógico sobre finanças, vida e escolhas. E. E. Deputado Domingos de Figueiredo.",
+  "lang": "pt-BR",
+  "id": "/v5/c",
+  "start_url": "/v5/c",
+  "scope": "/v5/",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#f3f1ec",
+  "theme_color": "#ffffff",
+  "categories": ["education", "games"],
+  "icons": [
+    { "src": "/v2/icones/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/v2/icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/v2/icones/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

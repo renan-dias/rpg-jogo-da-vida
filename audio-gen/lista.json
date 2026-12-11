@@ -1,0 +1,746 @@
+[
+ {
+  "id": "L01",
+  "voz": "ana",
+  "txt": "Alô, bom dia! Aqui é a Mariana, do RH da Horizonte Tech. Tudo bem com você? Olha, o seu currículo chamou muita atenção da nossa equipe, e eu queria te convidar pra uma entrevista presencial aqui na nossa sede, lá no Centro Financeiro de Vice Varginha. Vai ser uma dinâmica em grupo e depois uma conversa individual. Posso confirmar o seu nome na lista?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L02",
+  "voz": "robo",
+  "txt": "Olá. Esta é uma mensagem automática da Horizonte Tech. Você foi pré-selecionado para o processo seletivo do programa Jovem Talento. Compareça na data informada no seu e-mail com documento com foto e carteira de trabalho digital. Para confirmar, responda o e-mail. Obrigado.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L03",
+  "voz": "carlos",
+  "txt": "Oi, tudo certo? Rodrigo falando, gerente de operações da Horizonte. Eu vi a sua participação na dinâmica e gostei da forma como você se posicionou no grupo. Queria saber: se você entrasse amanhã, preferia começar no turno da manhã, com salário menor, ou no turno da noite, com adicional noturno?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L04",
+  "voz": "ana",
+  "txt": "Oi, é a Mariana de novo, do RH. Tenho uma notícia ótima: você foi aprovado no processo seletivo! Parabéns de verdade. Vou te mandar por e-mail a lista de documentos pra admissão. Bem-vindo à Horizonte!",
+  "tipo": "lig"
+ },
+ {
+  "id": "L05",
+  "voz": "ana",
+  "txt": "Oi, tudo bem? Aqui é a Mariana, do RH da Horizonte. Olha, eu queria te agradecer muito pela participação no processo. Infelizmente, dessa vez, a gente seguiu com outro candidato. Mas o seu perfil ficou no nosso banco de talentos, e eu tenho certeza de que logo aparece uma oportunidade. Não desanima, tá?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L06",
+  "voz": "ava",
+  "txt": "Oi! Juliana falando, eu sou headhunter da Talentos Minas Gerais. Encontrei o seu perfil numa indicação e achei super interessante. Tenho uma vaga de analista júnior numa empresa de tecnologia do Porto de Vice Varginha, com salário de dois mil e oitocentos reais e vale refeição. Você toparia participar do processo?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L07",
+  "voz": "jovem_m",
+  "txt": "Fala, tudo bom? Lucas aqui, do recrutamento do Mercado Vice. A gente tá contratando repositor e operador de caixa pro fim de ano. É temporário, três meses, mas pode efetivar. Mil e seiscentos reais mais cesta básica. Bora?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L08",
+  "voz": "dona_marta",
+  "txt": "Boa tarde. Aqui é a doutora Helena, diretora da Clínica Vida. Recebi o seu currículo para a vaga de recepcionista e gostaria de fazer uma pergunta rápida por telefone mesmo: como você lidaria com um paciente muito nervoso que chegou atrasado e está gritando na recepção?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L09",
+  "voz": "seu_jose",
+  "txt": "Alô, é o Tadeu, da oficina. O meu sobrinho falou bem de você. Tô precisando de alguém pra ajudar no balcão e no sistema de estoque. Não é registrado ainda não, mas pago toda sexta. Mil e quinhentos. Que que cê acha?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L10",
+  "voz": "carlos",
+  "txt": "Oi, é o Rodrigo. Desculpa ligar no seu dia de folga, mas o sistema caiu aqui e o cliente grande tá cobrando a entrega pra hoje. Consegue vir umas três horinhas? Eu te pago hora extra.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L11",
+  "voz": "ana",
+  "txt": "Oi, aqui é do RH. Estou ligando pra informar que, por causa da reestruturação da empresa, alguns cargos foram encerrados, e infelizmente o seu foi um deles. A gente vai te passar a rescisão, o FGTS e as orientações do seguro-desemprego por e-mail. Sinto muito mesmo.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L12",
+  "voz": "giuseppe",
+  "txt": "Buongiorno! Aqui é o Paolo, diretor geral. Escuta, o seu nome apareceu em todas as avaliações da equipe. Nós queremos te promover a supervisor. Mais responsabilidade, mais salário. Aceita?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L13",
+  "voz": "jovem_f",
+  "txt": "Amiga, amigo, sei lá, é a Fernanda do trampo! Escuta, o chefe tá procurando quem foi que apagou a planilha do financeiro. Eu sei que não foi você, mas o pessoal tá comentando. Se ele te chamar, fica calmo e fala a verdade, tá?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L14",
+  "voz": "dona_marta",
+  "txt": "Alô, meu filho? É a dona Lourdes. Eu comprei aquele produto com vocês semana passada e ele veio com defeito. Eu tô muito chateada. Vocês vão trocar ou eu vou ter que reclamar no site de reclamação?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L15",
+  "voz": "seu_jose",
+  "txt": "Boa tarde, companheiro, companheira. Aqui é do sindicato. Estamos convocando a categoria pra assembleia sobre o reajuste salarial deste ano. Se a proposta for aprovada, o piso sobe sete por cento. Contamos com a sua presença.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L16",
+  "voz": "robo",
+  "txt": "Comunicado da contabilidade. Identificamos um erro no cálculo da sua folha de pagamento. Será creditada a diferença de trezentos e vinte reais no próximo dia útil. Pedimos desculpas pelo transtorno.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L17",
+  "voz": "emma",
+  "txt": "Oi, tudo bem? Aqui é a Carol, da StartUp Capivara, de São Paulo. A gente viu o seu perfil no Piado e queria saber se você toparia trabalhar remoto, recebendo como PJ, três mil e quinhentos por mês. Sem carteira, mas com muita flexibilidade. Topa?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L18",
+  "voz": "carlos",
+  "txt": "Fala! Rodrigo aqui. Passei só pra te dar um retorno: o relatório que você entregou ontem salvou a reunião com o cliente. Mandou muito bem. Vou colocar isso na sua avaliação de desempenho.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L19",
+  "voz": "jovem_f",
+  "txt": "Oi, aqui é da Agência de Empregos Vice. A gente tem vagas de jovem aprendiz, auxiliar de produção e atendente. Só que pra se cadastrar tem uma taxa de cento e cinquenta reais. Você quer garantir a sua vaga?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L20",
+  "voz": "dona_marta",
+  "txt": "Oi, meu amor, é a mãe. Tudo bem por aí? Tô ligando só pra saber se você comeu direitinho. E olha, não esquece que domingo é o aniversário da sua avó, viu? Todo mundo vai lá. Te amo, se cuida.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L21",
+  "voz": "dona_marta",
+  "txt": "Filho, filha... desculpa te incomodar. A geladeira aqui de casa queimou, e eu tô sem dinheiro pra consertar até o fim do mês. Será que você consegue me ajudar com uns quatrocentos reais? Eu te devolvo quando puder.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L22",
+  "voz": "seu_jose",
+  "txt": "E aí, campeão, campeã? É o pai. Tô te ligando porque eu fiquei sabendo da entrevista. Tô orgulhoso de você, viu? Vai lá, chega cedo, olha no olho e fala a verdade. O resto vem.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L23",
+  "voz": "seu_jose",
+  "txt": "Oi, é o pai. Escuta, eu e sua mãe tivemos uma ideia: a gente quer abrir uma lanchonete aqui no bairro, e queria que você entrasse de sócio com a gente. Não tem salário fixo no começo, mas é nosso. Pensa com carinho.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L24",
+  "voz": "ana",
+  "txt": "Boa tarde, aqui é a coordenadora da Escola Municipal Vila Café. Estou ligando porque o seu filho está com um pouco de febre e chorando bastante. Seria possível alguém vir buscá-lo agora?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L25",
+  "voz": "jovem_m",
+  "txt": "Fala, mano, mana! Adivinha? Passei no vestibular da federal! Vou fazer engenharia! Tô muito feliz, precisava te contar primeiro. Bora comemorar no fim de semana!",
+  "tipo": "lig"
+ },
+ {
+  "id": "L26",
+  "voz": "dona_marta",
+  "txt": "Ô, querida, ô querido, é a tia Cida! Olha que notícia boa: a tia ganhou um dinheirinho na quermesse e resolveu te dar um presente de formatura adiantado. Vou fazer um pix de trezentos reais pra você. Usa com juízo!",
+  "tipo": "lig"
+ },
+ {
+  "id": "L27",
+  "voz": "ana",
+  "txt": "Boa noite, aqui é do Hospital Regional de Vice Varginha. Estamos ligando porque o seu avô deu entrada aqui na emergência, mas já está estável. A família pediu que alguém viesse acompanhar durante a noite.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L28",
+  "voz": "jovem_f",
+  "txt": "Oi, prima, primo! Então, eu vou casar! E quero você de padrinho, de madrinha! Só que a roupa e o presente ficam por sua conta, tá? Uns seiscentos reais. Você topa?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L29",
+  "voz": "dona_marta",
+  "txt": "Alô? É você, meu neto, minha neta? Ai, que saudade. A vó fez aquele bolo de fubá e guardou um pedaço pra você. Passa aqui quando puder. E estuda, viu? Estudo ninguém tira de você.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L30",
+  "voz": "robo",
+  "txt": "Olá. Esta é uma ligação do setor de cobrança do Banco Lince. Consta em nosso sistema uma fatura do cartão de crédito em atraso no valor de quatrocentos e oitenta reais. Para evitar juros e a negativação do seu nome, efetue o pagamento ainda hoje.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L31",
+  "voz": "carlos",
+  "txt": "Boa tarde, aqui é o Marcos, da Vice Imóveis. Estou ligando porque o aluguel deste mês está com cinco dias de atraso. Preciso que regularize até sexta, senão vou ter que aplicar a multa do contrato.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L32",
+  "voz": "jovem_f",
+  "txt": "Oi, tudo bem? Aqui é a Bruna da Tchau Telecom! Você foi escolhido pra uma oferta exclusiva: internet de quinhentos mega, mais celular com dados ilimitados, por apenas noventa e nove e noventa por mês, nos três primeiros meses. Posso ativar pra você agora?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L33",
+  "voz": "ana",
+  "txt": "Olá! Aqui é da Vida Plena Saúde. Temos um plano individual com consultas, exames e pronto-socorro por duzentos e trinta reais por mês. Com ele, você não paga nada quando precisar de atendimento. Gostaria de contratar?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L34",
+  "voz": "jovem_m",
+  "txt": "Opa, beleza? Aqui é o Diego da CredFácil. Tem um empréstimo pré-aprovado no seu CPF de três mil reais, cai na conta hoje! Só que os juros são de nove por cento ao mês. Quer aproveitar?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L35",
+  "voz": "andrew",
+  "txt": "Hi, oi! Aqui é o Ricardo, da corretora InvesteJá. Você sabia que deixar dinheiro parado na conta é perder dinheiro? A gente tem um CDB que rende cento e dez por cento do CDI, com garantia do fundo garantidor. Quer investir quinhentos reais?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L36",
+  "voz": "robo",
+  "txt": "Comunicado da Receita Federal. Sua declaração do imposto de renda caiu na malha fina por divergência de informações. Regularize a situação no portal oficial da Receita. A Receita Federal não envia links por mensagem nem solicita pagamentos por telefone.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L37",
+  "voz": "carlos",
+  "txt": "Boa tarde! Concessionária Vice Motos. A sua moto financiada está com duas parcelas atrasadas. Se não regularizar, ela pode ser recolhida. Quer negociar um acordo?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L38",
+  "voz": "jovem_m",
+  "txt": "Parabéns! Você foi sorteado no Show do Prêmio e ganhou um carro zero quilômetro! Pra liberar o seu prêmio, só precisa pagar a taxa de documentação de quatrocentos e noventa reais por pix agora mesmo. É por tempo limitado!",
+  "tipo": "lig"
+ },
+ {
+  "id": "L39",
+  "voz": "jovem_m",
+  "txt": "Oi, mãe? Oi, pai? Sou eu! Perdi meu celular, esse é o meu número novo. Escuta, tô numa situação chata aqui, preciso pagar um boleto urgente e meu aplicativo do banco não abre. Faz um pix de oitocentos pra essa conta que eu te mando? Amanhã eu te devolvo, juro.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L40",
+  "voz": "carlos",
+  "txt": "Boa tarde, aqui é da central de segurança do Banco Lince. Identificamos uma compra suspeita de dois mil e trezentos reais no seu cartão, numa loja de eletrônicos em Manaus. Para cancelar, preciso que você confirme o código que acabou de chegar por SMS.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L41",
+  "voz": "seu_jose",
+  "txt": "Escuta aqui com atenção. Não desliga. Estamos com um parente seu aqui. Se você quiser ver ele bem, faz agora um pix de mil e quinhentos reais. Não fala com ninguém. Você tem dez minutos.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L42",
+  "voz": "robo",
+  "txt": "Olá. Sua encomenda internacional está retida na fiscalização. Para liberar a entrega, é necessário pagar a taxa alfandegária de sessenta e sete reais e noventa centavos pelo link enviado por SMS. Caso contrário, o objeto será devolvido.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L43",
+  "voz": "jovem_f",
+  "txt": "Olá, aqui é do suporte do zapzap. Detectamos que alguém está tentando clonar sua conta. Pra proteger, vou te mandar um código de seis dígitos agora por SMS, e você me fala ele, tudo bem?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L44",
+  "voz": "brian",
+  "txt": "Fala, meu amigo! Aqui é o Kevin, gestor da Bitcon Pro. A gente tem um robô de investimentos que rende trinta por cento por mês, garantido. Já tem gente comprando carro com isso. Entra com mil reais hoje e no mês que vem você saca mil e trezentos.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L45",
+  "voz": "carlos",
+  "txt": "Aqui é o escrivão Moreira, da delegacia de crimes digitais. O seu CPF foi usado num esquema de lavagem de dinheiro. Para não ser intimado, você precisa transferir o saldo da sua conta para uma conta segura do tribunal enquanto a investigação acontece.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L46",
+  "voz": "giuseppe",
+  "txt": "Ciao! Paolo Ventura, investidor anjo. Vi o seu pitch e achei a ideia muito promissora. Posso colocar dez mil reais no seu negócio em troca de vinte por cento da empresa. O que me diz?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L47",
+  "voz": "seu_jose",
+  "txt": "Boa tarde, aqui é o Valdir, da Distribuidora Sul de Minas. O preço dos insumos subiu quinze por cento esse mês. Se você fechar um pedido grande agora, eu seguro o preço antigo. Fecha comigo?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L48",
+  "voz": "ana",
+  "txt": "Oi! É da Festa Boa Buffet. A gente tem um casamento sábado pra trezentas pessoas, e o nosso parceiro furou. Você consegue atender? Pago mil e oitocentos, mas tem que ser perfeito.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L49",
+  "voz": "ana",
+  "txt": "Olá, aqui é da Sala do Empreendedor da prefeitura. Estamos ligando pra avisar que o curso gratuito de gestão financeira para MEI começa semana que vem. São quatro encontros à noite. Posso inscrever você?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L50",
+  "voz": "seu_jose",
+  "txt": "Oi, é o Afonso, o contador. Passando pra lembrar que a guia do DAS do seu MEI vence dia vinte. São setenta e cinco reais. Se atrasar, gera multa e você perde benefícios do INSS. Paga direitinho, tá?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L51",
+  "voz": "jovem_f",
+  "txt": "Oiee! É a Bela Vice, do Flashgram, um milhão de seguidores! Amei seu produto. Faço uma divulgação nos meus stories por quinhentos reais. Vai bombar, confia!",
+  "tipo": "lig"
+ },
+ {
+  "id": "L52",
+  "voz": "carlos",
+  "txt": "Olha, aqui é o vizinho da sua loja. O barulho e a fila na frente tão atrapalhando a minha garagem. Se continuar assim, eu vou reclamar na prefeitura.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L53",
+  "voz": "ana",
+  "txt": "Olá! Aqui é a gerente de contas PJ do Banco Lince. O seu negócio foi aprovado pra uma linha de microcrédito de cinco mil reais com juros de um vírgula cinco por cento ao mês, pra capital de giro. Quer contratar?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L54",
+  "voz": "jovem_m",
+  "txt": "Velho, o meu pedido chegou frio e faltando item. Eu paguei quase oitenta reais. Ou vocês devolvem o meu dinheiro, ou eu vou detonar vocês no Piado.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L55",
+  "voz": "jovem_m",
+  "txt": "Fala, parceiro, parceira! É o Kaique. Mano, tô numa pior, perdi o emprego e o aluguel vence amanhã. Tem como me emprestar trezentos reais? Te pago mês que vem, palavra.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L56",
+  "voz": "ana",
+  "txt": "Olá! Aqui é da Faculdade Vice Tech. Você foi aprovado no nosso vestibular social com setenta por cento de bolsa no curso de Análise e Desenvolvimento de Sistemas. A mensalidade fica em cento e oitenta reais. Quer garantir a matrícula?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L57",
+  "voz": "jovem_f",
+  "txt": "Oi... é que... eu fiquei pensando em você. Tá a fim de sair sábado? Tem um show na Praia do Farol. Ah, e o ingresso é oitenta, cada um paga o seu, tá?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L58",
+  "voz": "jovem_m",
+  "txt": "Eaí, tudo certo? Aqui é da Vice Fit! Promoção de black friday: plano anual por setenta e nove por mês. Cuidar da saúde é investimento, hein!",
+  "tipo": "lig"
+ },
+ {
+  "id": "L59",
+  "voz": "carlos",
+  "txt": "Aqui é da Polícia Militar. O seu veículo foi visto envolvido numa ocorrência de trânsito, e o senhor, a senhora, precisa comparecer à delegacia para prestar esclarecimentos imediatamente.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L60",
+  "voz": "ana",
+  "txt": "Boa tarde, aqui é a doutora Patrícia. Sou advogada trabalhista. A empresa onde você trabalhou não depositou o seu FGTS por oito meses. Se quiser, posso entrar com uma ação. Meus honorários são trinta por cento no êxito.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L61",
+  "voz": "dona_marta",
+  "txt": "Olá, aqui é da ONG Mãos Dadas. Estamos procurando voluntários pra ensinar informática básica pra idosos aos sábados. Você teria interesse em ajudar?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L62",
+  "voz": "jovem_m",
+  "txt": "Aaalô! Você tá no ar na Rádio Vice FM! Responde certo e ganha quinhentos reais: qual é o nome do imposto que o microempreendedor individual paga todo mês? Três, dois, um...",
+  "tipo": "lig"
+ },
+ {
+  "id": "L63",
+  "voz": "dona_marta",
+  "txt": "Filho, filha, a mãe tá muito feliz! Vi o seu nome na lista da empresa, a vizinha que me mostrou. Você é o orgulho da família. Hoje tem bolo aqui em casa, viu?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L64",
+  "voz": "andrew",
+  "txt": "Olá, aqui é o Ricardo, gerente de investimentos. Vi que você está chegando na fase de planejar o futuro. Que tal começar uma previdência privada? Cem reais por mês hoje viram uma aposentadoria tranquila lá na frente.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L65",
+  "voz": "giuseppe",
+  "txt": "Aqui é o Paolo, CEO da Horizonte. Lembra de quando você chegou aqui pra entrevista? Olha onde você está agora. Estamos abrindo uma filial, e eu queria você na liderança. Pensa nisso.",
+  "tipo": "lig"
+ },
+ {
+  "id": "L66",
+  "voz": "brian",
+  "txt": "Fala! Lembra de mim? A gente fez aquela dinâmica da torre de papel juntos na entrevista da Horizonte. Então, eu abri uma empresa e tô montando o time. Lembrei de você na hora. Bora conversar?",
+  "tipo": "lig"
+ },
+ {
+  "id": "L67",
+  "voz": "jovem_f",
+  "txt": "Oi, boa tarde! Seu celular tem seguro? Porque a gente percebeu que a tela do seu aparelho está, digamos, meio comprometida. Com o Seguro Tela Feliz, por vinte e nove e noventa por mês, a troca sai de graça!",
+  "tipo": "lig"
+ },
+ {
+  "id": "L68",
+  "voz": "jovem_m",
+  "txt": "E aí, tudo bom? Aqui é da Bet da Sorte! Você ganhou cinquenta reais de bônus pra apostar no joguinho do bichinho. Deposita só cem e o bônus dobra! Bora ficar rico?",
+  "tipo": "lig"
+ },
+ {
+  "id": "A01",
+  "voz": "dona_marta",
+  "txt": "Oi, filho, oi filha, é a mãe. Cê já almoçou? Tem marmita na geladeira, é só esquentar, viu? Beijo.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A02",
+  "voz": "dona_marta",
+  "txt": "Ô, me responde aí, que eu tô vendo que você tá online! Ai, esse menino, essa menina... Me liga quando puder.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A03",
+  "voz": "dona_marta",
+  "txt": "Amor, a mãe tá muito orgulhosa da entrevista, tá? Vai com aquela camisa que eu passei. E não esquece o documento!",
+  "tipo": "zap"
+ },
+ {
+  "id": "A04",
+  "voz": "dona_marta",
+  "txt": "Filho, a conta de luz veio um absurdo esse mês, trezentos e pouco. Tem como você me ajudar com uma parte? Depois a gente conversa.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A05",
+  "voz": "dona_marta",
+  "txt": "Gente, alguém viu o carregador do meu celular? Eu deixei em cima da mesa e sumiu! Isso aqui é uma casa ou um buraco negro?",
+  "tipo": "zap"
+ },
+ {
+  "id": "A06",
+  "voz": "seu_jose",
+  "txt": "Fala, campeão. O pai tá aqui no serviço, mas passei só pra dizer: hoje é dia de mostrar quem você é. Boa sorte.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A07",
+  "voz": "seu_jose",
+  "txt": "Ô, cadê aqueles vinte reais que eu te emprestei semana passada, hein? Tô brincando... ou não, né. Kkk.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A08",
+  "voz": "seu_jose",
+  "txt": "Escuta o conselho do seu pai: não gasta tudo que ganha não. Guarda pelo menos um pouquinho todo mês. Lá na frente cê me agradece.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A09",
+  "voz": "seu_jose",
+  "txt": "O carro deu problema de novo. Vou ter que levar no Tadeu. Se você precisar de carona amanhã, vai de ônibus, tá?",
+  "tipo": "zap"
+ },
+ {
+  "id": "A10",
+  "voz": "avo",
+  "txt": "Alô? Alô? Isso aqui tá gravando? Ai, meu Deus... Oi, meu netinho, é a vó. Vem almoçar domingo. Tchau, tchau. Como desliga isso?",
+  "tipo": "zap"
+ },
+ {
+  "id": "A11",
+  "voz": "avo",
+  "txt": "Meu bem, a vó mandou aquela corrente de oração no grupo, cê viu? Repassa pra dez pessoas, que dá sorte, viu?",
+  "tipo": "zap"
+ },
+ {
+  "id": "A12",
+  "voz": "jovem_m",
+  "txt": "Mano, pega leve, devolve meu fone que cê pegou sem pedir. Tô falando sério, hein. Vou contar pra mãe.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A13",
+  "voz": "jovem_m",
+  "txt": "Aí, passei de ano, passei de ano! Agora cê me deve aquele lanche que cê prometeu!",
+  "tipo": "zap"
+ },
+ {
+  "id": "A14",
+  "voz": "jovem_m",
+  "txt": "Fala tu! Bora jogar hoje à noite? Fechei a sala, só falta você. Se não colar, vai pagar o açaí.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A15",
+  "voz": "jovem_m",
+  "txt": "Mano, cê viu o vídeo que eu te mandei? Eu chorei de rir. Assiste e me fala, sério.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A16",
+  "voz": "faber",
+  "txt": "Cara, então, eu tô meio apertado esse mês... tem como cê me emprestar uns cinquenta? Prometo que te devolvo sexta, de verdade.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A17",
+  "voz": "faber",
+  "txt": "Ô, parabéns pela entrevista! Já tô sabendo, a sua mãe contou pra minha mãe. Fofoca corre rápido nesse bairro, né?",
+  "tipo": "zap"
+ },
+ {
+  "id": "A18",
+  "voz": "jovem_f",
+  "txt": "Amigaaa, socorro! Eu não sei que roupa usar na entrevista. Me ajuda? Vou te mandar umas fotos, fala a verdade.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A19",
+  "voz": "jovem_f",
+  "txt": "Gente, eu passei! Eu passei na entrevista! Ai meu Deus, eu tô tremendo! Primeiro emprego registrado!",
+  "tipo": "zap"
+ },
+ {
+  "id": "A20",
+  "voz": "bia",
+  "txt": "Então... eu tava pensando em abrir um brechó online. Você topa ser minha sócia? Eu cuido das fotos e você da parte de vender.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A21",
+  "voz": "bia",
+  "txt": "Ai, eu tô tão cansada. Trabalho de dia, faculdade de noite... mas falta pouco, né? Bora, bora!",
+  "tipo": "zap"
+ },
+ {
+  "id": "A22",
+  "voz": "bia",
+  "txt": "Oi... então, sabe aquele filme que você falou? Estreou ontem. Se quiser ir... só se quiser, tá?",
+  "tipo": "zap"
+ },
+ {
+  "id": "A23",
+  "voz": "jovem_m",
+  "txt": "Ei, chegou bem em casa? Amei o rolê de ontem. A gente podia repetir, né?",
+  "tipo": "zap"
+ },
+ {
+  "id": "A24",
+  "voz": "jovem_f",
+  "txt": "Você sumiu, hein. Tá muito ocupado com esse emprego novo? Vê se aparece.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A25",
+  "voz": "carlos",
+  "txt": "Bom dia, pessoal. Reunião às nove em ponto na sala dois. Quem chegar atrasado vai apresentar o relatório. Obrigado.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A26",
+  "voz": "carlos",
+  "txt": "Oi, preciso daquele relatório até as cinco, tá? O cliente ligou de novo. Conto com você.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A27",
+  "voz": "carlos",
+  "txt": "Quero parabenizar a equipe pelo resultado do mês. Batemos a meta! Sexta tem pizza por conta da empresa.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A28",
+  "voz": "ana",
+  "txt": "Oi, tudo bem? Aqui é a Mariana, do RH. Só confirmando: amanhã você traz a carteira de trabalho digital e o comprovante de residência, beleza?",
+  "tipo": "zap"
+ },
+ {
+  "id": "A29",
+  "voz": "jovem_f",
+  "txt": "Gente do trampo, alguém pegou minha caneca azul? Ela tem valor sentimental, pelo amor de Deus.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A30",
+  "voz": "faber",
+  "txt": "Aí, o chefe tá de mau humor hoje. Se eu fosse você, nem pedia folga. Só tô avisando.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A31",
+  "voz": "brian",
+  "txt": "Oi! A gente se conheceu na dinâmica da Horizonte, lembra? Queria te dizer que você mandou muito bem na hora de organizar o grupo.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A32",
+  "voz": "emma",
+  "txt": "Oi, é a Camila da entrevista! Você sabe se eles já deram retorno? Eu tô roendo as unhas aqui.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A33",
+  "voz": "dona_marta",
+  "txt": "Bom dia, meu bem. Aquele bolo de pote ainda tem? Eu queria seis pra festa da minha neta. Pode trazer até sábado?",
+  "tipo": "zap"
+ },
+ {
+  "id": "A34",
+  "voz": "carlos",
+  "txt": "Oi, vi seu anúncio no Flashgram. Faz orçamento pra cem unidades? Se o preço for bom, fecho hoje.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A35",
+  "voz": "jovem_m",
+  "txt": "Mano, meu pedido ainda não chegou e já faz uma hora. Tá saindo da China, é?",
+  "tipo": "zap"
+ },
+ {
+  "id": "A36",
+  "voz": "avo",
+  "txt": "Bom dia, família abençoada! Que Deus ilumine o dia de todos! Tomem café, que faz bem.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A37",
+  "voz": "seu_jose",
+  "txt": "Pessoal, o churrasco de domingo tá confirmado. Cada um leva uma coisa. Quem não trouxer vai lavar a louça.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A38",
+  "voz": "dona_marta",
+  "txt": "Quem foi que pegou a tupperware da tia Neide? Ela tá perguntando no grupo desde ontem!",
+  "tipo": "zap"
+ },
+ {
+  "id": "A39",
+  "voz": "jovem_f",
+  "txt": "Tia, isso que a senhora mandou é fake news, tá? Não compartilha, por favor. Eu chequei.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A40",
+  "voz": "jovem_m",
+  "txt": "Oi, aqui é do RH. Pra garantir sua vaga, você precisa pagar o exame admissional de noventa reais nesse pix. É obrigatório.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A41",
+  "voz": "jovem_f",
+  "txt": "Oi, amiga! Troquei de número. Salva esse aí. Me faz um favorzinho? Paga um boleto pra mim que meu app tá bloqueado.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A42",
+  "voz": "brian",
+  "txt": "Ganhe dinheiro curtindo vídeos! Cada curtida vale cinco reais. Só depositar trinta pra ativar a conta. Bora?",
+  "tipo": "zap"
+ },
+ {
+  "id": "A43",
+  "voz": "carlos",
+  "txt": "Aqui é do banco. Sua conta vai ser bloqueada hoje. Clica no link que eu mandei e atualiza seus dados.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A44",
+  "voz": "seu_jose",
+  "txt": "Boa noite, aqui é o vizinho do cinco. O som tá meio alto, viu? Amanhã eu acordo cedo. Agradeço.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A45",
+  "voz": "faber",
+  "txt": "Pessoal, lembrem que o trabalho de prática profissional é pra sexta. Quem precisar de ajuda, me procura no intervalo.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A46",
+  "voz": "jovem_m",
+  "txt": "Velho, abri um negócio de capinha de celular. Se precisar, faço preço de amigo. Tela trincada? Tenho película também.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A47",
+  "voz": "dona_marta",
+  "txt": "Filho, olha, a mãe não vai mentir: tô preocupada com essa história de largar tudo pra empreender. Mas se for isso que você quer, a mãe apoia.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A48",
+  "voz": "seu_jose",
+  "txt": "Pensa bem na faculdade, viu? O pai não teve essa chance. Se precisar, a gente aperta aqui e ajuda.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A49",
+  "voz": "jovem_f",
+  "txt": "Amiga, descobri que tô grávida. Ainda não contei pra ninguém. Tô com medo e feliz ao mesmo tempo. Me liga?",
+  "tipo": "zap"
+ },
+ {
+  "id": "A50",
+  "voz": "carlos",
+  "txt": "Preciso falar com você amanhã às oito, na minha sala. Assunto sério. Não se atrase.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A51",
+  "voz": "ana",
+  "txt": "Oi, aqui é da Festa Boa. Amamos o seu serviço! Queremos fechar contrato fixo pra todos os eventos do mês.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A52",
+  "voz": "faber",
+  "txt": "Mano, o Kaique sumiu com o dinheiro que eu emprestei. Nunca mais empresto sem combinar direito.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A53",
+  "voz": "bia",
+  "txt": "Bom dia! Só passei pra te desejar boa sorte hoje. Você vai arrasar.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A54",
+  "voz": "jovem_f",
+  "txt": "A mãe mandou perguntar se você vem jantar. Ela fez lasanha. Responde logo senão eu como a sua parte.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A55",
+  "voz": "avo",
+  "txt": "Gente, a vó aprendeu a mandar áudio! Olha que chique. Beijo pra todos, fiquem com Deus.",
+  "tipo": "zap"
+ },
+ {
+  "id": "A56",
+  "voz": "emma",
+  "txt": "Parabéns! Seu número foi sorteado na promoção do supermercado. Pra receber o vale de mil reais, me passa o código que chegou por SMS.",
+  "tipo": "zap"
+ }
+]

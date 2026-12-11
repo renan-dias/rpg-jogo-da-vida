@@ -1,0 +1,24 @@
+/* Painel v3: o tabuleiro é o protagonista. */
+.corpo{grid-template-columns:minmax(0,1.7fr) minmax(400px,1fr)}
+.esq{position:relative}
+.mapa-box{background:#efe9dc}
+.mapa3 .carro-pos{transition:transform .3s cubic-bezier(.3,.7,.3,1)}
+.mapa-zoom{position:absolute;right:10px;bottom:16px;display:flex;flex-direction:column;gap:6px;z-index:3}
+.mapa-bolhas{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:2}
+.bolha-mapa{position:absolute;left:0;top:0;background:var(--cor,#111827);color:#fff;font:600 15px/1.25 Inter,sans-serif;padding:8px 13px;border-radius:14px;max-width:300px;box-shadow:0 6px 18px #0005;opacity:0;scale:.6;transition:opacity .25s,scale .3s cubic-bezier(.2,1.4,.4,1)}
+.bolha-mapa::after{content:'';position:absolute;left:50%;bottom:-8px;margin-left:-8px;border:8px solid transparent;border-bottom:0;border-top-color:var(--cor,#111827)}
+.bolha-mapa.on{opacity:1;scale:1}
+.bolha-mapa.festa{font-size:18px;animation:festa3 .9s ease-in-out 4}
+@keyframes festa3{50%{rotate:-4deg}}
+.ticker-m3{position:absolute;left:12px;bottom:12px;max-width:min(520px,70%);display:flex;flex-direction:column;gap:4px;pointer-events:none;z-index:4}
+.ticker-m3 div{background:#14171cdd;color:#fff;font:600 13px Inter;padding:5px 10px;border-radius:8px;animation:tk3 .4s ease-out}
+.ticker-m3 div:nth-child(n+4){opacity:.55}
+@keyframes tk3{from{transform:translateY(10px);opacity:0}}
+.proj3{position:absolute;left:12px;top:12px;z-index:5;box-shadow:0 2px 0 #0003}
+body.projetor .corpo{grid-template-columns:1fr;padding:0;height:calc(100vh - 78px)}
+body.projetor .dir{display:none}
+body.projetor .mapa-box{border:0;border-radius:0}
+body.projetor .ticker-m3 div{font-size:18px;padding:8px 14px}
+body.projetor .bolha-mapa{font-size:20px;max-width:380px}
+.barrinha{display:inline-block;width:70px;height:8px;border-radius:4px;background:#0001;overflow:hidden;vertical-align:middle}.barrinha i{display:block;height:100%}
+.rede3{width:100%;height:auto;max-height:520px;background:#fffdf7}

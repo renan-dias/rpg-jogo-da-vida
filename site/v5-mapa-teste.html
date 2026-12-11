@@ -1,0 +1,15 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mapa v5 (teste)</title><link rel="stylesheet" href="/css/v5/mapa5.css"><style>html,body{margin:0;height:100%}#m{position:fixed;inset:0}#info{position:fixed;left:8px;top:8px;z-index:9;background:#fffc;padding:6px 10px;border-radius:8px;font:13px sans-serif}</style></head>
+<body><div id="m"></div><div id="info"></div>
+<script type="module">
+import { TABS5 } from '/js/v5/dados/tabs5.js';
+import { montarMapa5 } from '/js/v5/mapa5-ui.js';
+const q = new URLSearchParams(location.search); const modo = q.get('modo') || 'dev', N = +(q.get('n') || 30); const B = TABS5[modo];
+const cores = ['#e53935', '#8e24aa', '#3949ab', '#039be5', '#00897b', '#7cb342', '#fdd835', '#fb8c00', '#6d4c41', '#546e7a'];
+const fv = ['moto', 'van', 'vuc', 'truck', 'carreta', 'frio']; const nomes = ['Ana', 'Bruno', 'Carla', 'Davi', 'Elis', 'Fábio', 'Gabi', 'Hugo', 'Iara', 'João'];
+const pubs = {}; for (let i = 0; i < N; i++) pubs['p' + i] = { n: nomes[i % 10] + ' ' + i, c: cores[i % 10], st: 'ok', pos: String((i * 7) % (B.CASAS.length - 1)), nv: i % 6, tr: ['melhor', 'bigtech', ''][i % 3], su: i % 4 === 0 ? 'X' : '', fv: fv[i % 6], lcor: cores[(i + 3) % 10], en: 'Transp ' + nomes[i % 10], cm: ['hatch', 'sedan', 'moto', null][i % 4] ? ['hatch01', 'sedan01', 'moto01'][i % 3] : null };
+pubs.p0.pos = '0';
+const M = window.M = montarMapa5(document.getElementById('m'), { B, pubs, eu: 'p0', focar: 0, kInicial: .3, onCasa: (c) => M.bolha(c.n, `<b>Casa ${c.n}</b><span>${B.TIPOS[c.tipo].nome}</span>`, { cls: 'grande' }), onCarro: (pid) => M.bolha(+pubs[pid].pos, pubs[pid].n) });
+window.pubs = pubs; window.B = B;
+let fr = 0, t0 = performance.now(); (function loop() { fr++; const t = performance.now(); if (t - t0 > 1000) { document.getElementById('info').textContent = `${modo} · ${N} peões · ${fr} fps`; fr = 0; t0 = t; } requestAnimationFrame(loop); })();
+</script></body></html>

@@ -1,0 +1,17 @@
+# dependências e segredos
+node_modules/
+.env
+.env.*
+!.env.example
+.vercel/
+
+# arquivos temporários de geração e teste
+audio-gen/tmp/
+testes/tmp*/
+*.log
+
+# geral
+__pycache__/
+*.pyc
+.venv*/
+.DS_Store

@@ -1,0 +1,12 @@
+@font-face{font-family:'Anton';src:url(/fonts/Anton-Regular.ttf)}
+@font-face{font-family:'Pacifico';src:url(/fonts/Pacifico-Regular.ttf)}
+@font-face{font-family:'Barlow Condensed';src:url(/fonts/BarlowCondensed-SemiBold.ttf);font-weight:600}
+@font-face{font-family:'Barlow Condensed';src:url(/fonts/BarlowCondensed-Bold.ttf);font-weight:700}
+@font-face{font-family:'Barlow Condensed';src:url(/fonts/BarlowCondensed-ExtraBold.ttf);font-weight:800}
+@font-face{font-family:'Inter';src:url(/fonts/Inter.ttf);font-weight:100 900}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+button{font:inherit;cursor:pointer}
+.neon{font-family:Pacifico;color:#ff2e88;text-shadow:0 0 12px #ff2e88aa}
+.vidro{background:linear-gradient(135deg,rgba(255,255,255,.22),rgba(255,255,255,.06));backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.65),inset 0 -1px 0 rgba(255,255,255,.12),0 10px 30px rgba(0,0,0,.25);position:relative;overflow:hidden}
+.vidro::before{content:'';position:absolute;inset:0;border-radius:inherit;background:radial-gradient(120% 60% at 20% 0%,rgba(255,255,255,.45),transparent 55%),linear-gradient(180deg,rgba(255,255,255,.18),transparent 40%);pointer-events:none;mix-blend-mode:screen}

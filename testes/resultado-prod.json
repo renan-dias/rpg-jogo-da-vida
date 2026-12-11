@@ -1,0 +1,178 @@
+{
+ "base": "https://rpg-jogo-da-vida.vercel.app",
+ "n": 5,
+ "res": [
+  [
+   "Criação de sala",
+   true,
+   "código PB9LB PIN 1490"
+  ],
+  [
+   "Entrar pelo código (todos)",
+   true,
+   "5 celulares"
+  ],
+  [
+   "Animação de formatação ~30 s",
+   true,
+   "terminou 31s após início"
+  ],
+  [
+   "Criação de personagem com foto + carteirinha",
+   true,
+   "foto na carteirinha de todos"
+  ],
+  [
+   "Início: celulares ligam (boot) com aparelhos diferentes",
+   true,
+   "['nokya', 'galaxias23', 'ifone15', 'nokya', 'ifone11'] ['aparelho so-stock', 'aparelho so-oneui', 'aparelho so-ios', 'aparelho so-stock', 'aparelho so-ios']"
+  ],
+  [
+   "Apresentação: roteiro + cronômetro no celular, mestre ajusta atributos e aluno é notificado",
+   true,
+   "rep 29 → 35"
+  ],
+  [
+   "Convite em massa por e-mail / spam / zapzap",
+   true,
+   "['zap', 'spam', 'zap', 'entrada', 'zap']"
+  ],
+  [
+   "Mestre vê as respostas dos alunos",
+   true,
+   "5 respostas"
+  ],
+  [
+   "Carta (golpe C35) só para um jogador + resposta",
+   true,
+   "golpes caídos: {'caiu': 1, 'evitou': 1}"
+  ],
+  [
+   "Pix entre jogadores",
+   true,
+   "841→791 e 2054→2104"
+  ],
+  [
+   "CTPS + salário (líquido INSS) + imposto (Leão)",
+   true,
+   "905 → salário 2653 → imposto 2501"
+  ],
+  [
+   "Prisão + fiança no banco",
+   true,
+   "preso → pagou R$ 500 → solto"
+  ],
+  [
+   "Mudança de atributo (painel do mestre → celular)",
+   true,
+   "fel 48 → 53"
+  ],
+  [
+   "Ligação: toque, atender, áudio gravado tocando, cronômetro",
+   true,
+   "currentTime=3.0s duração=21.4s"
+  ],
+  [
+   "Ligação com escolha depois + ligação recusada",
+   true,
+   "ok"
+  ],
+  [
+   "Ligação em massa (todos)",
+   true,
+   "5 celulares tocando"
+  ],
+  [
+   "Áudio de zap (disparado pelo mestre) toca com velocidade",
+   true,
+   "4 áudios no chat, currentTime=3.3s, velocidade 1.5x"
+  ],
+  [
+   "Áudio pré-gerado do histórico toca",
+   true,
+   "A01.mp3"
+  ],
+  [
+   "Piado: post real + curtir/repost/comentar/seguir em tempo real",
+   true,
+   "seguidores de A: 264"
+  ],
+  [
+   "Flashgram: post com foto aparece para outros",
+   true,
+   ""
+  ],
+  [
+   "Mestre posta como perfil (Vice Notícias)",
+   true,
+   ""
+  ],
+  [
+   "Mestre modera/apaga post (some nos celulares)",
+   true,
+   ""
+  ],
+  [
+   "Eventos geram posts automáticos",
+   true,
+   "['Processo Seletivo Jovem Talento 2026: co', '🚨 Diego Martins foi levado(a) ao Presíd', 'URGENTE: Mestre avisa que a Horizonte Te']"
+  ],
+  [
+   "Minigame Quiz Financeiro dá moedas",
+   true,
+   "{'jogo': 'Quiz', 'moedas': 50, 'ganho': 50}"
+  ],
+  [
+   "Minigame snake abre e roda",
+   true,
+   ""
+  ],
+  [
+   "Minigame 2048 abre e roda",
+   true,
+   ""
+  ],
+  [
+   "Minigame flappy abre e roda",
+   true,
+   ""
+  ],
+  [
+   "Minigame caca abre e roda",
+   true,
+   ""
+  ],
+  [
+   "Mestre bloqueia jogos",
+   true,
+   ""
+  ],
+  [
+   "Dinâmica: instrução + cronômetro, jogos bloqueados, nota muda atributos e dinheiro",
+   true,
+   "dinheiro 991 → 1491"
+  ],
+  [
+   "3 rodadas de dado: fichas andam no mapa",
+   true,
+   "['8', '14', '14', '11', '5']"
+  ],
+  [
+   "Tela trinca / linhas verdes durante a partida",
+   true,
+   ""
+  ],
+  [
+   "Salvar e retomar a sala em outro navegador (código + PIN)",
+   true,
+   "rodada 3, 5 jogadores"
+  ],
+  [
+   "Relatório final em slides",
+   true,
+   "12 slides"
+  ]
+ ],
+ "erros": [],
+ "seg": 282.31652426719666
+}
